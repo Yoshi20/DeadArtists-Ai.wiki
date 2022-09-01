@@ -1,5 +1,3 @@
-Welcome to the DeadArtists-Ai wiki!  
-
 Projects:
 - https://azukidemon.com/
 - https://www.trippinapetribe.xyz/
