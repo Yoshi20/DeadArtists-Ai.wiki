@@ -1,0 +1,1 @@
+This is the Dead Artists AI NFT Cookbook
