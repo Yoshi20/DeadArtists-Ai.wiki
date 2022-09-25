@@ -16,7 +16,7 @@ setUriPrefix = ipfs://JSONCIDHERE/
 setOnlyWhitelisted = false
 setCost = PublicMintPrice
 
-# Preisberechnung
+## Preisberechnung
 1 ETH = 10^-18
 0.05 = 5*10^-16
 https://goerli.etherscan.io/unitconverter?wei=50000000000000000
