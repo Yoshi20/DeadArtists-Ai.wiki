@@ -1,3 +1,5 @@
+# Contract
+
 **Config to start the Minting Process (Whitelist):**
 set cost for Whitelist NFTs
 set maxMintWL
@@ -13,3 +15,10 @@ setUriPrefix = ipfs://JSONCIDHERE/
 **Config to start the Minting Process (Public):**
 setOnlyWhitelisted = false
 setCost = PublicMintPrice
+
+# Preisberechnung
+1 ETH = 10^-18
+0.05 = 5*10^-16
+https://goerli.etherscan.io/unitconverter?wei=50000000000000000
+
+
