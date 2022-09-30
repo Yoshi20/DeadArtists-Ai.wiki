@@ -6,6 +6,10 @@ Projects:
 Info:
 - https://nftevening.com/nft-marketing-companies
 
+Good to know:
+https://nftinspect.xyz/
+https://nftcalendar.io/
+
 Tutorials:
 - https://docs.alchemy.com/docs/nft-minter
 - https://docs.alchemy.com/docs/how-to-mint-an-nft-from-code
