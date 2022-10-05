@@ -9,6 +9,8 @@ Info:
 Good to know:
 https://nftinspect.xyz/
 https://nftcalendar.io/
+
+Presale/whitelisting:
 https://app.bothead.io/
 
 Tutorials:
