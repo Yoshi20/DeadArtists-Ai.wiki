@@ -9,6 +9,7 @@ Info:
 Good to know:
 https://nftinspect.xyz/
 https://nftcalendar.io/
+https://app.bothead.io/
 
 Tutorials:
 - https://docs.alchemy.com/docs/nft-minter
