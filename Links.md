@@ -8,6 +8,7 @@ Info:
 
 Good to know:
 https://nftinspect.xyz/
+https://medium.com/web-design-web-developer-magazine/quick-hack-to-refresh-opensea-metadata-on-many-nfts-quickly-6b8a2a52b080
 https://nftcalendar.io/
 
 Presale/whitelisting:
