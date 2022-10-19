@@ -33,3 +33,6 @@ setCost = PublicMintPrice
 https://goerli.etherscan.io/unitconverter?wei=50000000000000000
 
 
+**Reveal**
+Aktualisiere Metadata:
+https://www.nftrefreshmetadata.com/
