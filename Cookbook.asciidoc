@@ -39,12 +39,7 @@ https://www.nftrefreshmetadata.com/
 
 
 # Whitelisting Ablauf
-**Collect Address (space + address + space + ...)**
-Bsp: 0x07b8Eed7161Fbd77da9e0276Abea19b22fc168B6 0xf586a35b0A055B9673120f04EdeB061DADeA98AC
-
-
-**Address Import**
-Als ENV hinzufügen & Server neustarten
-
-**Merkletree root erzeugen**
-Lokal mit neuer ENV ```console.log(DeadArtistsMerkleTree.toString());``` aufrufen.
+1. Collect Addresses
+2. Import addresses: Als ENV hinzufügen (address + space + address + space + ...) & Server neustarten
+3. Merkletree root erzeugen -> Lokal mit neuer ENV ```console.log(DeadArtistsMerkleTree.toString());``` aufrufen
+4. Merkletree root dem SmartContract hinzufügen (etherscan.io)
