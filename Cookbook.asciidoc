@@ -43,3 +43,25 @@ https://www.nftrefreshmetadata.com/
 2. Import addresses: Als ENV hinzufügen (address + space + address + space + ...) & Server neustarten
 3. Merkletree root erzeugen -> Lokal mit neuer ENV ```console.log(DeadArtistsMerkleTree.toString());``` aufrufen
 4. Merkletree root dem SmartContract hinzufügen (etherscan.io)
+
+
+# TODOs:
+
+## Vorgängig:
+
+0. DeadArtistAI Wallet erstellen
+1. KEYS ändern (?)
+- ALCHEMY_API_KEY
+- ETHERSCAN_API_KEY
+2. blups im Code behandeln!
+
+
+## Bei Release:
+
+1. SmartContract deployen (5% royality, 50 mints per user, 3 wl mints per user)
+2. contract auf etherscan reviewen
+3. flat SmartContract kopieren und auf etherscan verifizieren (ABI so belassen)
+4. ENV var updaten (lokal und auf heroku):
+ - CONTRACT_ADDRESS
+ - WHITELIST_ADDRESSES
+5. merkle root erzeugen
