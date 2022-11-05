@@ -17,6 +17,8 @@ setMerkleRoot = 0xMERKLEROOT
 
 setUriPrefix = ipfs://JSONCIDHERE/
 
+setHiddenMetadataUri= ipfs://JSONCIDHERE
+
 
 **Config to start the Minting Process (Public):**
 
