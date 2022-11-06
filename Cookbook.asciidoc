@@ -1,4 +1,5 @@
 # Contract
+
 **Config to start the Minting Process (Whitelist):**
 
 set cost for Whitelist NFTs
