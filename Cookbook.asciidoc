@@ -1,6 +1,6 @@
 # Contract
 
-**Config to start the Minting Process (Whitelist):**
+**1. Config to start the Minting Process (Whitelist):**
 
 set cost for Whitelist NFTs
 
@@ -22,7 +22,7 @@ setHiddenMetadataUri= ipfs://JSONCIDHERE
 
 
 
-**Config to start the Minting Process (Public):**
+**2. Config to start the Minting Process (Public):**
 
 Call Funktion "Mint for Adress" Reserve 200 Dead Artists NFT for Dead Artists Vault.
 
