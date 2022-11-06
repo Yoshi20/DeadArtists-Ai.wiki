@@ -22,6 +22,8 @@ setHiddenMetadataUri= ipfs://JSONCIDHERE
 
 **Config to start the Minting Process (Public):**
 
+Call Funktion "Mint for Adress" Reserve 200 Dead Artists NFT for Dead Artists Vault.
+
 setOnlyWhitelisted = false
 
 setCost = PublicMintPrice
