@@ -2,7 +2,8 @@
 
 **1. Config to start the Minting Process (Whitelist):**
 
-- set cost for Whitelist NFTs
+- set cost for public NFTs
+- set costWL for Whitelist NFTs
 - set maxMintWL
 - setPaused = false
 - setRevealed = true
@@ -13,11 +14,11 @@
 - setHiddenMetadataUri= ipfs://JSONCIDHERE
 
 
-
 **2. Config to start the Minting Process (Public):**
+
 - Call Funktion "Mint for Adress" Reserve 200 Dead Artists NFT for Dead Artists Vault.
 - setOnlyWhitelisted = false
-- setCost = PublicMintPrice
+
 
 **Preisberechnung**
 
