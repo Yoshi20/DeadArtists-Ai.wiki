@@ -2,33 +2,22 @@
 
 **1. Config to start the Minting Process (Whitelist):**
 
-set cost for Whitelist NFTs
-
-set maxMintWL
-
-setPaused = false
-
-setRevealed = true
-
-setRoyalityInfo [1/2] = WalletAdressReceiver
-
-setRoyalityInfo [2/2] = Royality (500 = 5%)
-
-setMerkleRoot = 0xMERKLEROOT
-
-setUriPrefix = ipfs://JSONCIDHERE/
-
-setHiddenMetadataUri= ipfs://JSONCIDHERE
+- set cost for Whitelist NFTs
+- set maxMintWL
+- setPaused = false
+- setRevealed = true
+- setRoyalityInfo [1/2] = WalletAdressReceiver
+- setRoyalityInfo [2/2] = Royality (500 = 5%)
+- setMerkleRoot = 0xMERKLEROOT
+- setUriPrefix = ipfs://JSONCIDHERE/
+- setHiddenMetadataUri= ipfs://JSONCIDHERE
 
 
 
 **2. Config to start the Minting Process (Public):**
-
-Call Funktion "Mint for Adress" Reserve 200 Dead Artists NFT for Dead Artists Vault.
-
-setOnlyWhitelisted = false
-
-setCost = PublicMintPrice
+- Call Funktion "Mint for Adress" Reserve 200 Dead Artists NFT for Dead Artists Vault.
+- setOnlyWhitelisted = false
+- setCost = PublicMintPrice
 
 **Preisberechnung**
 
