@@ -2,6 +2,7 @@ Projects:
 - https://azukidemon.com/
 - https://www.trippinapetribe.xyz/
 - https://www.krapopolis.com/
+- https://nft.communi3.io/
 
 Info:
 - https://nftevening.com/nft-marketing-companies
